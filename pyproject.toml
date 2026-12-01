@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sumoocr"
+version = "0.1.0"
+description = "SumoOCR tiny: a 1M-parameter CPU OCR pipeline for business documents in Latin-script languages"
+dynamic = ["readme"]  # built from README.md by setup.py
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Docsumo" }]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "opencv-python-headless>=4.8",
+    "onnxruntime>=1.18",
+]
+keywords = ["ocr", "text-recognition", "documents", "invoices", "receipts", "onnx", "cpu"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+
+[project.optional-dependencies]
+openvino = ["openvino>=2024.0"]
+pil = ["pillow"]
+test = ["pytest"]
+
+[project.scripts]
+sumoocr = "sumoocr.cli:main"
+
+[project.urls]
+Homepage = "https://huggingface.co/docsumo/sumoOCR-tiny"
+"Benchmark report" = "https://huggingface.co/docsumo/sumoOCR-tiny/blob/main/REPORT.md"
+
+[tool.setuptools]
+packages = ["sumoocr"]
+
+[tool.setuptools.package-data]
+sumoocr = ["models/*.onnx", "models/*.json"]
