@@ -62,6 +62,8 @@ Full numbers are in [Benchmarks](#benchmarks) and the [benchmark report](REPORT.
 
 > SumoOCR tiny reads **text lines**. For whole pages it runs after a text detector (see [How it works](#how-it-works)); it does not produce layout blocks, tables or reading order.
 
+Need checkbox and signature detection, more complex documents, or higher accuracy? Try [Docsumo](https://www.docsumo.com).
+
 ![SumoOCR tiny: word F1 by benchmark](charts/word_f1_by_benchmark.svg)
 
 ## Quickstart
