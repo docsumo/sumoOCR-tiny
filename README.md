@@ -229,3 +229,7 @@ Apache-2.0, the same licence as its base model, PP-OCRv6 tiny (PaddlePaddle); se
   url    = {https://huggingface.co/docsumo/sumoOCR-tiny}
 }
 ```
+
+---
+
+Need checkbox and signature detection, more complex documents, or higher accuracy? Try [Docsumo](https://www.docsumo.com).
