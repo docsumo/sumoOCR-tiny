@@ -47,7 +47,7 @@ SumoOCR tiny is a text-line recognizer from Docsumo: Paddle's PP-OCRv6 tiny reco
 | | SumoOCR tiny |
 |---|---|
 | **Size** | 1.04M parameters, 1.8 MB (0.43M detector + 0.61M recognizer) |
-| **Speed** | 0.28 s a page (3.55 pages per second) on one CPU core, whole pipeline |
+| **Speed** | 0.28 s a page (3.55 pages per second) on one CPU core (Mac mini M4), whole pipeline |
 | **Accuracy** (word F1) | FUNSD 83.8 · SROIE 91.3 · XFUND 95.2 · OmniDocBench (English) 91.9 |
 | **Languages** | English and European Latin-script languages (German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech, Hungarian, Turkish, Romanian, Nordic) |
 | **Runtime** | ONNX Runtime (default) or OpenVINO, CPU only; no PyTorch or PaddlePaddle needed |
@@ -141,7 +141,7 @@ The page is scaled for the detector, its text boxes are cut out at full resoluti
 
 ## Benchmarks
 
-Word F1 (x 100) on whole pages, every engine on the same page images on CPU with one thread; bold = best in the column. Details, confidence intervals and the method: [benchmark report](REPORT.md).
+Word F1 (x 100) on whole pages, every engine on the same page images on CPU with one thread; bold = best in the column. Speed (pages/s) was measured on a Mac mini M4, 1 CPU core. Details, confidence intervals and the method: [benchmark report](REPORT.md).
 
 | System (CPU) | FUNSD | SROIE | XFUND | OmniDocBench (EN) | Business Docs | pages/s | License |
 |---|---|---|---|---|---|---|---|
@@ -169,7 +169,7 @@ The same ground-truth line crops for every recognizer (no detector): character e
 
 ## Speed
 
-One process in a container limited to 1 vCPU (arm64), every engine on the same 100 pages (20 from each benchmark), taking turns page by page; whole pages, detection included.
+**Hardware: Mac mini M4, 1 CPU core.** One process in a Docker container limited to 1 vCPU and 8 GB (`--cpus=1 --memory=8g`, Linux arm64), every engine on the same 100 pages (20 from each benchmark), taking turns page by page; whole pages, detection included.
 
 | Configuration | mean word F1 (4 benchmarks) | pages/s | ms per page, 1 core (mean / P90) | License |
 |---|---|---|---|---|

@@ -2,11 +2,11 @@
 
 [Model card](README.md) · [Systems compared](#systems-compared) · [Datasets](#datasets) · [Method](#method)
 
-SumoOCR tiny against Paddle's PP-OCRv6 tiny recognizer, PaddleOCR, OCRia-nano-1, Indra and Tesseract on four public benchmarks (FUNSD, SROIE, XFUND, OmniDocBench) and a 41-page public and business document set (Business Docs). CPU, one thread, the same page images and the same scorer for every engine. Run 2026-12-01.
+SumoOCR tiny against Paddle's PP-OCRv6 tiny recognizer, PaddleOCR, OCRia-nano-1, Indra and Tesseract on four public benchmarks (FUNSD, SROIE, XFUND, OmniDocBench) and a 41-page public and business document set (Business Docs). CPU, one thread, the same page images and the same scorer for every engine. Speed was measured on a Mac mini M4, 1 CPU core. Run 2026-12-01.
 
 - **Accuracy**: SumoOCR tiny is ahead of PP-OCRv6 tiny, PaddleOCR tiny, OCRia-nano-1 and Tesseract on every set (outside the 95 % confidence interval), and ahead of Indra on SROIE (+2.2), XFUND (+1.5), OmniDocBench (+1.9) and Business Docs (+0.6); FUNSD (+0.4) is within the 95 % CI.
 - **Fine-tune vs base**: same architecture and size as PP-OCRv6 tiny, +4.9 on FUNSD, +2.0 on SROIE, +0.7 on XFUND; 21 % fewer character errors on FUNSD lines. The page-level gaps also include pipeline differences (see [Systems compared](#systems-compared)); the line-level table compares the two recognizers on the same crops.
-- **Speed**: 0.28 s a page (3.55 pages/s) on one core for the shipped INT8 QDQ build — the fastest engine tested: 1.65x faster than OCRia-nano-1 (0.46 s), 1.72x faster than Indra (0.48 s), 3.3x faster than Tesseract (0.93 s) and 8.7x faster than PaddleOCR tiny (2.44 s, native). The unquantized FP32 ONNX Runtime build also runs ahead of OCRia-nano-1 and Indra at 0.45 s (2.20 pages/s), with mean word F1 90.7 vs 90.6.
+- **Speed**: 0.28 s a page (3.55 pages/s) on one core of a Mac mini M4 for the shipped INT8 QDQ build — the fastest engine tested: 1.65x faster than OCRia-nano-1 (0.46 s), 1.72x faster than Indra (0.48 s), 3.3x faster than Tesseract (0.93 s) and 8.7x faster than PaddleOCR tiny (2.44 s, native). The unquantized FP32 ONNX Runtime build also runs ahead of OCRia-nano-1 and Indra at 0.45 s (2.20 pages/s), with mean word F1 90.7 vs 90.6.
 - **Adaptive small-print detection**: the detector caps the long side at 1,280 px on normal pages and automatically steps up to 2,400 px on dense small print (~2 % of pages), reading OmniDocBench newspapers at 95.0 (Indra 94.9) at 344 ms mean on OmniDocBench.
 
 ![Accuracy against speed](charts/accuracy_vs_speed.svg)
@@ -100,7 +100,7 @@ Each ground-truth line cut from the page and read by each recognizer, no detecto
 
 ## Speed
 
-One process inside a Docker container limited to 1 vCPU and 8 GB (arm64, M4 host). Every engine took turns page by page (order rotating), each warmed up first; 100 pages, 20 from each set; whole pages, detection included.
+**Hardware: Mac mini M4, 1 CPU core.** One process inside a Docker container limited to 1 vCPU and 8 GB (`--cpus=1 --memory=8g`, Linux arm64). Every engine took turns page by page (order rotating), each warmed up first; 100 pages, 20 from each set; whole pages, detection included.
 
 | Configuration | mean word F1 (4 benchmarks) | pages/s | ms per page, 1 core (mean / P90) | License |
 |---|---|---|---|---|
@@ -167,7 +167,7 @@ None of the four public benchmarks is in SumoOCR tiny's training data. PP-OCRv6'
 - **Scoring**: each engine's lines are put in reading order by one shared routine, then scored with the SumoOCR blog's scorer: word F1 is a case-insensitive bag-of-words F1, so it ignores reading order. Paired page bootstrap, 1,000 draws.
 - **Ground truth**: FUNSD's annotations are noisy and SROIE's are upper-cased (compare engines, not absolute values); OmniDocBench's inline formulas are removed from the ground truth.
 - **Tesseract** was told each page's language; the other engines read every page with one multilingual model.
-- **Speed** is one host (arm64, M4); x86 was not measured in this run.
+- **Speed** is one host: a Mac mini M4 (Apple M4, 10 cores: 4 performance + 6 efficiency; 24 GB), each engine on 1 CPU core. The timing container is `python:3.12.8-slim` on Linux arm64 (Docker in a Linux VM on macOS), started with `--cpus=1 --memory=8g`, with ONNX Runtime 1.32.0 and OpenVINO 2026.4.1. x86 was not measured in this run.
 - **Licences**: the benchmark sets are for research use (report scores, don't redistribute pages).
 
 ## Reproduce

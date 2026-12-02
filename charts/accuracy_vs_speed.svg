@@ -1,42 +1,55 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='820' height='480' viewBox='0 0 820 480'>
-<rect width='820' height='480' fill='#fcfcfb'/>
-<text x='70.0' y='28.0' font-size='19' fill='#0b0b0b' text-anchor='start' font-weight='800' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Accuracy vs speed on CPU</text>
-<text x='70.0' y='50.0' font-size='12' fill='#3d3c3a' text-anchor='start' font-weight='500' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Average word F1 over FUNSD, SROIE, XFUND and OmniDocBench (up = more accurate) against pages</text>
-<text x='70.0' y='66.0' font-size='12' fill='#3d3c3a' text-anchor='start' font-weight='500' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>per second on one CPU core (right = faster). Each label: average word F1 · pages per second · licence.</text>
-<line x1='70' x2='770' y1='376.0' y2='376.0' stroke='#e6e5e1'/>
-<text x='62.0' y='380.0' font-size='12' fill='#6f6e69' text-anchor='end' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>80</text>
-<line x1='70' x2='770' y1='288.0' y2='288.0' stroke='#e6e5e1'/>
-<text x='62.0' y='292.0' font-size='12' fill='#6f6e69' text-anchor='end' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>84</text>
-<line x1='70' x2='770' y1='200.0' y2='200.0' stroke='#e6e5e1'/>
-<text x='62.0' y='204.0' font-size='12' fill='#6f6e69' text-anchor='end' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>88</text>
-<line x1='70' x2='770' y1='112.0' y2='112.0' stroke='#e6e5e1'/>
-<text x='62.0' y='116.0' font-size='12' fill='#6f6e69' text-anchor='end' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>92</text>
-<line x1='70.0' x2='70.0' y1='90' y2='420' stroke='#e6e5e1'/>
-<text x='70.0' y='438.0' font-size='12' fill='#6f6e69' text-anchor='middle' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
-<line x1='245.0' x2='245.0' y1='90' y2='420' stroke='#e6e5e1'/>
-<text x='245.0' y='438.0' font-size='12' fill='#6f6e69' text-anchor='middle' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1</text>
-<line x1='420.0' x2='420.0' y1='90' y2='420' stroke='#e6e5e1'/>
-<text x='420.0' y='438.0' font-size='12' fill='#6f6e69' text-anchor='middle' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2</text>
-<line x1='595.0' x2='595.0' y1='90' y2='420' stroke='#e6e5e1'/>
-<text x='595.0' y='438.0' font-size='12' fill='#6f6e69' text-anchor='middle' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>3</text>
-<line x1='770.0' x2='770.0' y1='90' y2='420' stroke='#e6e5e1'/>
-<text x='770.0' y='438.0' font-size='12' fill='#6f6e69' text-anchor='middle' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>4</text>
-<line x1='70' x2='770' y1='420' y2='420' stroke='#6f6e69'/>
-<text x='420.0' y='466.0' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='700' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>pages per second, 1 CPU core (higher is faster)</text>
-<text transform='translate(18,255) rotate(-90)' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='700' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>average word F1 (higher is more accurate)</text>
-<circle cx='141.8' cy='215.4' r='6' fill='#fcfcfb' stroke='#8a8984' stroke-width='2.5'/>
-<text x='153.8' y='211.4' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>PaddleOCR tiny</text>
-<text x='153.8' y='226.4' font-size='11' fill='#3d3c3a' text-anchor='start' font-weight='500' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>87.3 · 0.41 pages/s (native) · Apache-2.0</text>
-<circle cx='446.2' cy='250.6' r='7' fill='#8a8984' stroke='#fcfcfb' stroke-width='2'/>
-<text x='458.2' y='254.6' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>OCRia-nano-1</text>
-<text x='458.2' y='269.6' font-size='11' fill='#3d3c3a' text-anchor='start' font-weight='500' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>85.7 · 2.15 pages/s · custom licence</text>
-<circle cx='432.2' cy='178.0' r='7' fill='#8a8984' stroke='#fcfcfb' stroke-width='2'/>
-<text x='444.2' y='174.0' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Indra 1.2.0</text>
-<text x='444.2' y='189.0' font-size='11' fill='#3d3c3a' text-anchor='start' font-weight='500' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>89.0 · 2.07 pages/s · OpenRAIL-M (modified)</text>
-<circle cx='257.2' cy='389.2' r='7' fill='#8a8984' stroke='#fcfcfb' stroke-width='2'/>
-<text x='269.2' y='393.2' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Tesseract 5</text>
-<text x='269.2' y='408.2' font-size='11' fill='#3d3c3a' text-anchor='start' font-weight='500' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>79.4 · 1.07 pages/s · Apache-2.0</text>
-<circle cx='691.2' cy='142.8' r='9' fill='#2a78d6' stroke='#fcfcfb' stroke-width='2'/>
-<text x='677.2' y='132.8' font-size='16' fill='#0b0b0b' text-anchor='end' font-weight='800' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>SumoOCR tiny</text>
-<text x='677.2' y='150.8' font-size='12' fill='#3d3c3a' text-anchor='end' font-weight='600' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>90.6 · <tspan font-size='15' font-weight='800' fill='#2a78d6'>3.55 pages/s</tspan> · Apache-2.0</text>
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='592' viewBox='0 0 860 592' role='img' aria-labelledby='t d' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<title id='t'>Accuracy vs speed on CPU</title>
+<desc id='d'>Average word F1 against pages per second on one CPU core of a Mac mini M4. PaddleOCR tiny: 87.3 F1, 0.41 pages per second, Apache-2.0. OCRia-nano-1: 85.7 F1, 2.15 pages per second, custom licence. Indra 1.2.0: 89.0 F1, 2.07 pages per second, OpenRAIL-M (modified). Tesseract 5: 79.4 F1, 1.07 pages per second, Apache-2.0. SumoOCR tiny: 90.6 F1, 3.55 pages per second, Apache-2.0.</desc>
+<rect x='0.5' y='0.5' width='859' height='591' rx='12' fill='#fcfcfb' stroke='#e1e0d9'/>
+<text x='24.0' y='40.0' font-size='22' fill='#0b0b0b' text-anchor='start' font-weight='800'>Accuracy vs speed on CPU</text>
+<text x='24.0' y='64.0' font-size='14' fill='#52514e' text-anchor='start' font-weight='400'>Whole-page OCR, averaged over FUNSD, SROIE, XFUND and OmniDocBench.</text>
+<rect x='610' y='20' width='214' height='30' rx='15' fill='none' stroke='#c3c2b7' stroke-width='1.5'/>
+<text x='717.0' y='40.0' font-size='13.5' fill='#0b0b0b' text-anchor='middle' font-weight='700'>Mac mini M4 · 1 CPU core</text>
+<text x='24.0' y='100.0' font-size='13' fill='#52514e' text-anchor='start' font-weight='700'>Average word F1</text>
+<line x1='64' x2='824' y1='416.0' y2='416.0' stroke='#e1e0d9'/>
+<text x='54.0' y='420.5' font-size='13' fill='#6f6e69' text-anchor='end' font-weight='500'>80</text>
+<line x1='64' x2='824' y1='316.0' y2='316.0' stroke='#e1e0d9'/>
+<text x='54.0' y='320.5' font-size='13' fill='#6f6e69' text-anchor='end' font-weight='500'>85</text>
+<line x1='64' x2='824' y1='216.0' y2='216.0' stroke='#e1e0d9'/>
+<text x='54.0' y='220.5' font-size='13' fill='#6f6e69' text-anchor='end' font-weight='500'>90</text>
+<text x='64.0' y='517.0' font-size='13' fill='#6f6e69' text-anchor='middle' font-weight='500'>0</text>
+<line x1='254.0' x2='254.0' y1='116' y2='496' stroke='#e1e0d9'/>
+<text x='254.0' y='517.0' font-size='13' fill='#6f6e69' text-anchor='middle' font-weight='500'>1</text>
+<line x1='444.0' x2='444.0' y1='116' y2='496' stroke='#e1e0d9'/>
+<text x='444.0' y='517.0' font-size='13' fill='#6f6e69' text-anchor='middle' font-weight='500'>2</text>
+<line x1='634.0' x2='634.0' y1='116' y2='496' stroke='#e1e0d9'/>
+<text x='634.0' y='517.0' font-size='13' fill='#6f6e69' text-anchor='middle' font-weight='500'>3</text>
+<line x1='824.0' x2='824.0' y1='116' y2='496' stroke='#e1e0d9'/>
+<text x='824.0' y='517.0' font-size='13' fill='#6f6e69' text-anchor='middle' font-weight='500'>4</text>
+<line x1='64' x2='64' y1='116' y2='496' stroke='#c3c2b7'/>
+<line x1='64' x2='824' y1='496' y2='496' stroke='#c3c2b7'/>
+<text x='444.0' y='542.0' font-size='13' fill='#52514e' text-anchor='middle' font-weight='700'>Pages per second on 1 CPU core</text>
+<text x='794.0' y='139.0' font-size='12.5' fill='#6f6e69' text-anchor='end' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>faster and more accurate</text>
+<path d='M802 140 L814 128 M806 128 H814 V136' fill='none' stroke='#6f6e69' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='141.9' cy='270.0' r='5.5' fill='#fcfcfb' stroke='#898781' stroke-width='2.5'><title>PaddleOCR tiny: 87.3 F1, 0.41 pages/s, Apache-2.0</title></circle>
+<text x='156.9' y='275.0' font-size='15' fill='#0b0b0b' text-anchor='start' font-weight='700' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>PaddleOCR tiny</text>
+<text x='156.9' y='293.0' font-size='13' fill='#52514e' text-anchor='start' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>87.3 F1 · 0.41 pages/s</text>
+<text x='156.9' y='309.0' font-size='12' fill='#6f6e69' text-anchor='start' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>Apache-2.0</text>
+<circle cx='472.5' cy='302.0' r='7' fill='#898781' stroke='#fcfcfb' stroke-width='2'><title>OCRia-nano-1: 85.7 F1, 2.15 pages/s, custom licence</title></circle>
+<text x='487.5' y='307.0' font-size='15' fill='#0b0b0b' text-anchor='start' font-weight='700' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>OCRia-nano-1</text>
+<text x='487.5' y='325.0' font-size='13' fill='#52514e' text-anchor='start' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>85.7 F1 · 2.15 pages/s</text>
+<text x='487.5' y='341.0' font-size='12' fill='#6f6e69' text-anchor='start' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>custom licence</text>
+<circle cx='457.3' cy='236.0' r='7' fill='#898781' stroke='#fcfcfb' stroke-width='2'><title>Indra 1.2.0: 89.0 F1, 2.07 pages/s, OpenRAIL-M (modified)</title></circle>
+<text x='472.3' y='241.0' font-size='15' fill='#0b0b0b' text-anchor='start' font-weight='700' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>Indra 1.2.0</text>
+<text x='472.3' y='259.0' font-size='13' fill='#52514e' text-anchor='start' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>89.0 F1 · 2.07 pages/s</text>
+<text x='472.3' y='275.0' font-size='12' fill='#6f6e69' text-anchor='start' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>OpenRAIL-M (modified)</text>
+<circle cx='267.3' cy='428.0' r='7' fill='#898781' stroke='#fcfcfb' stroke-width='2'><title>Tesseract 5: 79.4 F1, 1.07 pages/s, Apache-2.0</title></circle>
+<text x='282.3' y='433.0' font-size='15' fill='#0b0b0b' text-anchor='start' font-weight='700' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>Tesseract 5</text>
+<text x='282.3' y='451.0' font-size='13' fill='#52514e' text-anchor='start' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>79.4 F1 · 1.07 pages/s</text>
+<text x='282.3' y='467.0' font-size='12' fill='#6f6e69' text-anchor='start' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>Apache-2.0</text>
+<circle cx='738.5' cy='204.0' r='19' fill='#2a78d6' fill-opacity='0.13'/>
+<circle cx='738.5' cy='204.0' r='9.5' fill='#2a78d6' stroke='#fcfcfb' stroke-width='2'><title>SumoOCR tiny: 90.6 F1, 3.55 pages/s, Apache-2.0</title></circle>
+<text x='708.5' y='177.0' font-size='20' fill='#0b0b0b' text-anchor='end' font-weight='800' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>SumoOCR tiny</text>
+<rect x='594.5' y='187.0' width='114' height='26' rx='13.0' fill='#2a78d6'/>
+<text x='651.5' y='205.0' font-size='14' fill='#ffffff' text-anchor='middle' font-weight='700' textLength='90'>3.55 pages/s</text>
+<text x='584.5' y='205.0' font-size='14' fill='#0b0b0b' text-anchor='end' font-weight='700' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>90.6 F1</text>
+<text x='708.5' y='235.0' font-size='12' fill='#6f6e69' text-anchor='end' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>Apache-2.0</text>
+<circle cx='30' cy='568' r='4.5' fill='#fcfcfb' stroke='#898781' stroke-width='2'/>
+<text x='42.0' y='572.0' font-size='12' fill='#6f6e69' text-anchor='start' font-weight='500'>PaddleOCR tiny was timed outside the 1-CPU container, on the same machine with one thread (it has no Linux arm64 build).</text>
 </svg>
