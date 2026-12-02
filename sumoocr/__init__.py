@@ -8,4 +8,4 @@
 from .ocr import Line, SumoOCR
 
 __all__ = ["SumoOCR", "Line"]
-__version__ = "0.1.0"
+__version__ = "1.0.0"

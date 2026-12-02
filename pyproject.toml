@@ -1,16 +1,15 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77.0.3"]  # 77.0.3: SPDX `license` string and `license-files` (PEP 639)
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "sumoocr"
-version = "0.1.0"
 description = "SumoOCR tiny: a 1M-parameter CPU OCR pipeline for business documents in Latin-script languages"
-dynamic = ["readme"]  # built from README.md by setup.py
+dynamic = ["version", "readme"]  # version: sumoocr/__init__.py; readme: built from README.md by setup.py
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Docsumo" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.23",
     "opencv-python-headless>=4.8",
@@ -19,6 +18,12 @@ dependencies = [
 keywords = ["ocr", "text-recognition", "documents", "invoices", "receipts", "onnx", "cpu"]
 classifiers = [
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
     "Operating System :: OS Independent",
     "Intended Audience :: Developers",
     "Topic :: Scientific/Engineering :: Image Recognition",
@@ -38,6 +43,9 @@ Homepage = "https://huggingface.co/docsumo/sumoOCR-tiny"
 
 [tool.setuptools]
 packages = ["sumoocr"]
+
+[tool.setuptools.dynamic]
+version = { attr = "sumoocr.__version__" }
 
 [tool.setuptools.package-data]
 sumoocr = ["models/*.onnx", "models/*.json"]
