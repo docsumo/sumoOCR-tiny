@@ -51,5 +51,5 @@
 <text x='584.5' y='205.0' font-size='14' fill='#0b0b0b' text-anchor='end' font-weight='700' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>90.6 F1</text>
 <text x='708.5' y='235.0' font-size='12' fill='#6f6e69' text-anchor='end' font-weight='500' stroke='#fcfcfb' stroke-width='5' stroke-linejoin='round' paint-order='stroke'>Apache-2.0</text>
 <circle cx='30' cy='568' r='4.5' fill='#fcfcfb' stroke='#898781' stroke-width='2'/>
-<text x='42.0' y='572.0' font-size='12' fill='#6f6e69' text-anchor='start' font-weight='500'>PaddleOCR tiny was timed outside the 1-CPU container, on the same machine with one thread (it has no Linux arm64 build).</text>
+<text x='42.0' y='572.0' font-size='12' fill='#6f6e69' text-anchor='start' font-weight='500'>PaddleOCR tiny was timed outside the 1-CPU container, on the same machine with one thread.</text>
 </svg>

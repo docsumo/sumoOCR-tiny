@@ -113,7 +113,7 @@ Each ground-truth line cut from the page and read by each recognizer, no detecto
 | SumoOCR | 91.7 | 0.91 | 1,103 / 1,976 | not released |
 | PaddleOCR 3.7, tiny (PP-OCRv6 tiny det + rec) ¹ | 87.3 | 0.41 | 2,444 / 4,527 | Apache-2.0 |
 
-¹ PaddlePaddle has no Linux arm64 build, so PaddleOCR could not run in the 1-vCPU container: it was timed natively on the same host, one thread (`cpu_threads=1`), 100 pages (8.7x the time of SumoOCR tiny run the same way on the same pages). Paddle's CPU kernels on ARM are much slower than its x86 path.
+¹ PaddleOCR was not run in the 1-vCPU container: it was timed natively on the same host, one thread (`cpu_threads=1`), 100 pages (8.7x the time of SumoOCR tiny run the same way on the same pages). Paddle's CPU kernels on ARM are much slower than its x86 path.
 
 Mean ms per page by set:
 
@@ -144,7 +144,7 @@ SumoOCR tiny is the fastest engine on every benchmark set: synthetic-calibrated 
 | SumoOCR tiny | `sumoocr` package defaults: PP-OCRv6 tiny detector (INT8 QDQ, adaptive 1,280 → 2,400 px) + SumoOCR tiny recognizer (INT8 QDQ, opset-20 Gelu), ONNX Runtime | 0.7 MB + 1.1 MB (0.43M + 0.61M params) | Apache-2.0 |
 | SumoOCR tiny (FP32) | same pipeline and adaptive 1,280 → 2,400 px detection with unquantized FP32 ONNX opset-20 `Gelu(tanh)` models, ONNX Runtime | 1.8 MB + 2.4 MB (0.43M + 0.61M params) | Apache-2.0 |
 | Paddle tiny rec (our pipeline) | PP-OCRv6 tiny detector (1,600 px) + the stock PP-OCRv6 tiny recognizer (Latin head, its native height 48, space bias 3.0), FP32, OpenVINO: the base SumoOCR tiny was fine-tuned from | 1.8 + 2.4 MB | Apache-2.0 |
-| PaddleOCR 3.7 | Paddle's own package (PaddlePaddle 3.3.1), `cpu_threads=1`: PP-OCRv6 tiny detector + recognizer, with its page orientation, unwarping and line orientation models off. Run natively: PaddlePaddle has no Linux arm64 build for the container. | 183 MB downloaded | Apache-2.0 |
+| PaddleOCR 3.7 | Paddle's own package (PaddlePaddle 3.3.1), `cpu_threads=1`: PP-OCRv6 tiny detector + recognizer, with its page orientation, unwarping and line orientation models off. Run natively on the same host, outside the container. | 183 MB downloaded | Apache-2.0 |
 | OCRia-nano-1 | LlamaIndex, through LiteParse 2.21.3 (`num_workers=1`, word boxes on) | 72 MB package (8.1M params + runtime) | OCRia-nano-1 licence (free under $2M revenue / funding) |
 | Indra 1.2.0 | Datalab `indra-ocr`, OCR mode, `threads=1`, math on (its default; same text on business pages) | 109 MB | code Apache-2.0, weights modified OpenRAIL-M (free under $5M; no competing use) |
 | Tesseract 5 | `--oem 1 --psm 3`, tessdata_fast, told the page's language | 1-4 MB per language | Apache-2.0 |
